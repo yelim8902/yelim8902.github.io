@@ -76,12 +76,12 @@ I aim to build reliable, transparent, and verifiable AI solutions for critical r
 
 \cvsection{Experience}
 
-\entry{AI Research Intern, \href{https://www.ineeji.com/}{INEEJI}}{Sep 2026 -- Present}{Research Team 2 · AlphaWeather, an AI assistant for weather forecasters}
+\entry{AI Research Intern, \href{https://www.ineeji.com/}{INEEJI}}{Sep 2026 -- Present}{Research Team 2 · AlphaWeather, an AI assistant for weather forecasters (national R\&D)}
 \begin{points}
-  \item Designed a background-removal preprocessing tool based on cropping, color separation, and brightness, raising Gemma's recognition accuracy of high/low-pressure locations and values on weather charts from 24.9\% (Gemma alone) to 99.7\% (with the tool).
-  \item Diagnosed the crop-range bottleneck of a CNN that extracts station temperatures from weather charts, improving accuracy from 72.7\% to 90.4\%; on the same task, GPT-4o and Gemini reached 48\% and 62\%.
-  \item Experimenting with fine-tuning open-source Gemma and tool calling for air-gapped deployment, toward a common model that works across chart types (in progress).
-  \item Reviewed a rubric-based VQA evaluation set and built an automated QA-generation pipeline to evaluate and improve answer accuracy.
+  \item Defined a 23-task VQA taxonomy for forecaster materials and a 77-type benchmark to track learning, forgetting, and transfer.
+  \item Built LoRA fine-tuning recipes for Gemma 4 31B via failure analysis (e.g., wind-barb reading 0\% $\rightarrow$ 96\%) and domain teacher models matching single-task specialists (up to 98.2\%).
+  \item Designed a chart-reading tool raising Gemma's pressure-system recognition from 24.9\% to 99.7\%.
+  \item Built an LLM pipeline generating 2,913 rubric-graded reasoning questions from forecaster captions.
 \end{points}
 
 \entry{Reporter, Financial Friends}{Apr 2026 -- Present}{\href{https://www.youtube.com/@FSCKorea}{Financial Services Commission} (\ko{금융위원회})}
